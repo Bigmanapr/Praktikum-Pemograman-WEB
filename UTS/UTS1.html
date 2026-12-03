@@ -1,0 +1,89 @@
+<!--Nama:Bigman Apriadi Nugroho-->
+<!--NIM:252520088-->
+<!--Kelas:TI.B-->
+<!--Matkul:Praktikum Pemograman WEB-->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perpustakaan Kampus</title>
+    <link rel="stylesheet" href="UTS1.css">
+</head>
+<body>
+
+
+    <header>
+        <h1>Perpustakaan Kampus</h1>
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#layanan">Layanan</a>
+            <a href="#informasi">Informasi</a>
+        </nav>
+    </header>
+
+    <main>
+        <center>
+        <section id="beranda">
+            <h2>Selamat Datang</h2>
+            <p>Selamat datang di Perpustakaan Kampus Universitas Muhamadiyah Purworejo.</p>
+            <p>Melayani Berbagai Kebutuhan Mahasiswa.</p>
+        </center>
+        </section>
+
+        <section id="layanan">
+        <center>
+            <h2>Layanan Perpustakaan</h2>
+        </center>
+            <div class="container">
+
+                <div class="card">
+                    <h3 id="layanan1">Peminjaman Buku</h3>
+                    <p>Jam: 08.00 - 15.00</p>
+                    <p>Layanan peminjaman berbagai koleksi buku.</p>
+                    <p>Melayani berbagai peminjaman buku,mulai dari Buku Sains,Buku Novel,dsb</p>
+                    <button onclick="cekLayanan('Peminjaman Buku')">
+                        Cek Layanan
+                    </button>
+                </div>
+
+                <div class="card">
+                    <h3 id="layanan2">Pengembalian Buku</h3>
+                    <p>Jam: 08.00 - 15.00</p>
+                    <p>Layanan pengembalian buku perpustakaan.</p>
+                    <p>Pengembalian buku wajib membawa Kartu Tanda Anggota Perpustakaan</p>
+                    <p>Keterlambatan pengembalian buku wajib membayar denda Rp.1000</p>
+                    <button onclick="cekLayanan('Pengembalian Buku')">
+                        Cek Layanan
+                    </button>
+                </div>
+
+                <div class="card">
+                    <h3 id="layanan3">Ruang Baca</h3>
+                    <p>Jam: 08.00 - 16.00</p>
+                    <p>Fasilitas membaca dengan nyaman.</p>
+                    <p>Menyediakan ruang baca yang nyaman, aman, dan terdapat kopi dan jajanan gratis</p>
+                    <button onclick="cekLayanan('Ruang Baca')">
+                        Cek Layanan
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="informasi">
+            <h2>Informasi</h2>
+            <p id="info">Informasi layanan perpustakaan.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Perpustakaan Kampus</p>
+        <P>Universitas Muhamadiyah Purworejo</P>
+        <p>Gedung A4 Lantai 2,Kampus Barat Universitas Muhamadiyah Purworejo,JL.K.H Ahmad Dahlan No.3,Kecamatan Purworejo,Kabupaten Purworejo,Jawa Tengah 54111</p>
+    </footer>
+
+    <script src="UTS1.js"></script>
+</body>
+</html>
